@@ -4,7 +4,7 @@
   <TypeSignature Language="DocId" Value="T:SkiaSharp.Views.Mac.SKGLLayer" />
   <AssemblyInfo>
     <AssemblyName>SkiaSharp.Views.Mac</AssemblyName>
-    <AssemblyVersion>4.150.0.0</AssemblyVersion>
+    <AssemblyVersion>4.160.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>CoreAnimation.CAOpenGLLayer</BaseTypeName>
@@ -22,7 +22,7 @@
       <MemberType>Constructor</MemberType>
       <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Mac</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters />
       <Docs>
@@ -37,7 +37,7 @@
       <MemberType>Property</MemberType>
       <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Mac</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>SkiaSharp.SKSize</ReturnType>
@@ -55,7 +55,7 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Mac</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -82,7 +82,7 @@
       <MemberType>Property</MemberType>
       <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Mac</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>SkiaSharp.GRContext</ReturnType>
@@ -100,7 +100,7 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Mac</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -113,38 +113,38 @@
         <summary>Implement this to draw on the canvas.</summary>
         <remarks>
           <format type="text/markdown"><![CDATA[
-## Remarks
-
-There are two ways to draw on this surface: by overriding the
-<xref:SkiaSharp.Views.Mac.SKGLLayer.OnPaintSurface(SkiaSharp.Views.Mac.SKPaintGLSurfaceEventArgs)>
-method, or by attaching a handler to the
-<xref:SkiaSharp.Views.Mac.SKGLLayer.PaintSurface>
-event.
-
-> [!IMPORTANT]
-> If this method is overridden, then the base must be called, otherwise the
-> event will not be fired.
-
-## Examples
-
-```csharp
-protected override void OnPaintSurface (SKPaintGLSurfaceEventArgs e)
-{
-    // call the base method
-    base.OnPaintSurface (e);
-
-    var surface = e.Surface;
-    var surfaceWidth = e.BackendRenderTarget.Width;
-    var surfaceHeight = e.BackendRenderTarget.Height;
-
-    var canvas = surface.Canvas;
-
-    // draw on the canvas
-
-    canvas.Flush ();
-}
-```
-]]></format>
+             ## Remarks
+            
+             There are two ways to draw on this surface: by overriding the
+             <xref:SkiaSharp.Views.Mac.SKGLLayer.OnPaintSurface(SkiaSharp.Views.Mac.SKPaintGLSurfaceEventArgs)>
+             method, or by attaching a handler to the
+             <xref:SkiaSharp.Views.Mac.SKGLLayer.PaintSurface>
+             event.
+            
+             > [!IMPORTANT]
+             > If this method is overridden, then the base must be called, otherwise the
+             > event will not be fired.
+            
+             ## Examples
+            
+             ```csharp
+             protected override void OnPaintSurface (SKPaintGLSurfaceEventArgs e)
+             {
+                 // call the base method
+                 base.OnPaintSurface (e);
+            
+                 var surface = e.Surface;
+                 var surfaceWidth = e.BackendRenderTarget.Width;
+                 var surfaceHeight = e.BackendRenderTarget.Height;
+            
+                 var canvas = surface.Canvas;
+            
+                 // draw on the canvas
+            
+                 canvas.Flush ();
+             }
+             ```
+             ]]></format>
         </remarks>
       </Docs>
     </Member>
@@ -155,7 +155,7 @@ protected override void OnPaintSurface (SKPaintGLSurfaceEventArgs e)
       <MemberType>Event</MemberType>
       <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Mac</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.EventHandler&lt;SkiaSharp.Views.Mac.SKPaintGLSurfaceEventArgs&gt;</ReturnType>
@@ -164,30 +164,30 @@ protected override void OnPaintSurface (SKPaintGLSurfaceEventArgs e)
         <summary>Occurs when the canvas needs to be redrawn.</summary>
         <remarks>
           <format type="text/markdown"><![CDATA[
-## Remarks
-
-There are two ways to draw on this surface: by overriding the
-<xref:SkiaSharp.Views.Mac.SKGLLayer.OnPaintSurface(SkiaSharp.Views.Mac.SKPaintGLSurfaceEventArgs)>
-method, or by attaching a handler to the
-<xref:SkiaSharp.Views.Mac.SKGLLayer.PaintSurface>
-event.
-
-## Examples
-
-```csharp
-myLayer.PaintSurface += (sender, e) => {
-    var surface = e.Surface;
-    var surfaceWidth = e.BackendRenderTarget.Width;
-    var surfaceHeight = e.BackendRenderTarget.Height;
-
-    var canvas = surface.Canvas;
-
-    // draw on the canvas
-
-    canvas.Flush ();
-};
-```
-]]></format>
+             ## Remarks
+            
+             There are two ways to draw on this surface: by overriding the
+             <xref:SkiaSharp.Views.Mac.SKGLLayer.OnPaintSurface(SkiaSharp.Views.Mac.SKPaintGLSurfaceEventArgs)>
+             method, or by attaching a handler to the
+             <xref:SkiaSharp.Views.Mac.SKGLLayer.PaintSurface>
+             event.
+            
+             ## Examples
+            
+             ```csharp
+             myLayer.PaintSurface += (sender, e) => {
+                 var surface = e.Surface;
+                 var surfaceWidth = e.BackendRenderTarget.Width;
+                 var surfaceHeight = e.BackendRenderTarget.Height;
+            
+                 var canvas = surface.Canvas;
+            
+                 // draw on the canvas
+            
+                 canvas.Flush ();
+             };
+             ```
+             ]]></format>
         </remarks>
       </Docs>
     </Member>
@@ -198,7 +198,7 @@ myLayer.PaintSurface += (sender, e) => {
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Mac</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>

@@ -3,12 +3,8 @@
   <TypeSignature Language="ILAsm" Value=".class public auto ansi beforefieldinit SKDrawingArea extends Gtk.DrawingArea" />
   <TypeSignature Language="DocId" Value="T:SkiaSharp.Views.Gtk.SKDrawingArea" />
   <AssemblyInfo>
-    <AssemblyName>SkiaSharp.Views.Gtk3</AssemblyName>
-    <AssemblyVersion>4.150.0.0</AssemblyVersion>
-  </AssemblyInfo>
-  <AssemblyInfo>
     <AssemblyName>SkiaSharp.Views.Gtk4</AssemblyName>
-    <AssemblyVersion>4.150.0.0</AssemblyVersion>
+    <AssemblyVersion>4.160.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>Gtk.DrawingArea</BaseTypeName>
@@ -16,11 +12,14 @@
   <Interfaces />
   <Attributes>
     <Attribute>
-      <AttributeName Language="C#">[System.ComponentModel.ToolboxItem(true)]</AttributeName>
+      <AttributeName Language="C#">[System.Runtime.CompilerServices.Nullable(0)]</AttributeName>
+    </Attribute>
+    <Attribute>
+      <AttributeName Language="C#">[System.Runtime.CompilerServices.NullableContext(1)]</AttributeName>
     </Attribute>
   </Attributes>
   <Docs>
-    <summary>A GTK# view that can be drawn on using SkiaSharp drawing commands.</summary>
+    <summary>A GTK view that can be drawn on using SkiaSharp drawing commands.</summary>
     <remarks />
   </Docs>
   <Members>
@@ -30,12 +29,8 @@
       <MemberSignature Language="DocId" Value="M:SkiaSharp.Views.Gtk.SKDrawingArea.#ctor" />
       <MemberType>Constructor</MemberType>
       <AssemblyInfo>
-        <AssemblyName>SkiaSharp.Views.Gtk3</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Gtk4</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters />
       <Docs>
@@ -49,12 +44,8 @@
       <MemberSignature Language="DocId" Value="P:SkiaSharp.Views.Gtk.SKDrawingArea.CanvasSize" />
       <MemberType>Property</MemberType>
       <AssemblyInfo>
-        <AssemblyName>SkiaSharp.Views.Gtk3</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Gtk4</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>SkiaSharp.SKSize</ReturnType>
@@ -62,7 +53,7 @@
       <Docs>
         <summary>Gets the current canvas size.</summary>
         <value>The current canvas size in pixels.</value>
-        <remarks>The canvas size may be different to the view size as a result of the current device's pixel density.</remarks>
+        <remarks>The canvas size uses backing-surface pixels unless <see cref="P:SkiaSharp.Views.Gtk.SKDrawingArea.IgnorePixelScaling" /> is enabled.</remarks>
       </Docs>
     </Member>
     <Member MemberName="Dispose">
@@ -72,57 +63,33 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Gtk4</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue />
-      <Parameters />
-      <Docs>
-        <summary>Releases the resources used by the current instance of the <see cref="T:SkiaSharp.Views.Gtk.SKDrawingArea" /> class.</summary>
-        <remarks></remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="Dispose">
-      <MemberSignature Language="C#" Value="protected override void Dispose (bool disposing);" />
-      <MemberSignature Language="ILAsm" Value=".method familyhidebysig virtual instance void Dispose(bool disposing) cil managed" />
-      <MemberSignature Language="DocId" Value="M:SkiaSharp.Views.Gtk.SKDrawingArea.Dispose(System.Boolean)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>SkiaSharp.Views.Gtk3</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
       </ReturnValue>
-      <Parameters>
-        <Parameter Name="disposing" Type="System.Boolean" />
-      </Parameters>
+      <Parameters />
       <Docs>
-        <param name="disposing">
-          <see langword="true" /> to release both managed and native resources; <see langword="false" /> to release only native resources.</param>
-        <summary>Releases the resources used by this <see cref="T:SkiaSharp.Views.Gtk.SKDrawingArea" />.</summary>
-        <remarks></remarks>
+        <summary>Releases the resources used by the current instance of the <see cref="T:SkiaSharp.Views.Gtk.SKDrawingArea" /> class.</summary>
+        <remarks />
       </Docs>
     </Member>
-    <Member MemberName="OnDrawn">
-      <MemberSignature Language="C#" Value="protected override bool OnDrawn (Cairo.Context cr);" />
-      <MemberSignature Language="ILAsm" Value=".method familyhidebysig virtual instance bool OnDrawn(class Cairo.Context cr) cil managed" />
-      <MemberSignature Language="DocId" Value="M:SkiaSharp.Views.Gtk.SKDrawingArea.OnDrawn(Cairo.Context)" />
-      <MemberType>Method</MemberType>
+    <Member MemberName="IgnorePixelScaling">
+      <MemberSignature Language="C#" Value="public bool IgnorePixelScaling { get; set; }" />
+      <MemberSignature Language="ILAsm" Value=".property instance bool IgnorePixelScaling" />
+      <MemberSignature Language="DocId" Value="P:SkiaSharp.Views.Gtk.SKDrawingArea.IgnorePixelScaling" />
+      <MemberType>Property</MemberType>
       <AssemblyInfo>
-        <AssemblyName>SkiaSharp.Views.Gtk3</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyName>SkiaSharp.Views.Gtk4</AssemblyName>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Boolean</ReturnType>
       </ReturnValue>
-      <Parameters>
-        <Parameter Name="cr" Type="Cairo.Context" />
-      </Parameters>
       <Docs>
-        <param name="cr">The <see cref="T:Cairo.Context" /> to be used to paint the widget.</param>
-        <summary>Default handler for the Gtk.Widget.Drawn event.</summary>
-        <returns>Returns <see langword="true" /> to stop other handlers from being invoked for the event, or <see langword="false" /> to continue the event propagation.</returns>
-        <remarks>Override this method in a subclass to provide a default handler for the Gtk.Widget.Drawn event. The <see cref="T:Cairo.Context" /> will be disposed after this method returns, so you should not keep a reference to it outside of the scope of this method.</remarks>
+        <summary>Gets or sets whether paint coordinates use logical pixels instead of backing-surface pixels.</summary>
+        <value>To be added.</value>
+        <remarks>By default, paint coordinates use physical pixels. When enabled, paint events expose logical <c>Info</c> and physical <c>RawInfo</c>; the canvas is scaled to match logical coordinates.</remarks>
       </Docs>
     </Member>
     <Member MemberName="OnPaintSurface">
@@ -131,12 +98,8 @@
       <MemberSignature Language="DocId" Value="M:SkiaSharp.Views.Gtk.SKDrawingArea.OnPaintSurface(SkiaSharp.Views.Desktop.SKPaintSurfaceEventArgs)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
-        <AssemblyName>SkiaSharp.Views.Gtk3</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Gtk4</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -149,57 +112,56 @@
         <summary>Implement this to draw on the canvas.</summary>
         <remarks>
           <format type="text/markdown"><![CDATA[
-## Remarks
-
-There are two ways to draw on this surface: by overriding the
-<xref:SkiaSharp.Views.Gtk.SKDrawingArea.OnPaintSurface(SkiaSharp.Views.Desktop.SKPaintSurfaceEventArgs)>
-method, or by attaching a handler to the
-<xref:SkiaSharp.Views.Gtk.SKDrawingArea.PaintSurface>
-event.
-
-> [!IMPORTANT]
-> If this method is overridden, then the base must be called, otherwise the
-> event will not be fired.
-
-## Examples
-
-```csharp
-protected override void OnPaintSurface (SKPaintSurfaceEventArgs e)
-{
-    // call the base method
-    base.OnPaintSurface (e);
-
-    var surface = e.Surface;
-    var surfaceWidth = e.Info.Width;
-    var surfaceHeight = e.Info.Height;
-
-    var canvas = surface.Canvas;
-
-    // draw on the canvas
-
-    canvas.Flush ();
-}
-```
-]]></format>
+             ## Remarks
+            
+             There are two ways to draw on this surface: by overriding the
+             <xref:SkiaSharp.Views.Gtk.SKDrawingArea.OnPaintSurface(SkiaSharp.Views.Desktop.SKPaintSurfaceEventArgs)>
+             method, or by attaching a handler to the
+             <xref:SkiaSharp.Views.Gtk.SKDrawingArea.PaintSurface>
+             event.
+            
+             > [!IMPORTANT]
+             > If this method is overridden, then the base must be called, otherwise the
+             > event will not be fired.
+            
+             ## Examples
+            
+             ```csharp
+             protected override void OnPaintSurface (SKPaintSurfaceEventArgs e)
+             {
+                 // call the base method
+                 base.OnPaintSurface (e);
+            
+                 var surface = e.Surface;
+                 var surfaceWidth = e.Info.Width;
+                 var surfaceHeight = e.Info.Height;
+            
+                 var canvas = surface.Canvas;
+            
+                 // draw on the canvas
+            
+                 canvas.Flush ();
+             }
+             ```
+             ]]></format>
         </remarks>
       </Docs>
     </Member>
     <Member MemberName="PaintSurface">
-      <MemberSignature Language="C#" Value="public event EventHandler&lt;SkiaSharp.Views.Desktop.SKPaintSurfaceEventArgs&gt; PaintSurface;" />
+      <MemberSignature Language="C#" Value="public event EventHandler&lt;SkiaSharp.Views.Desktop.SKPaintSurfaceEventArgs&gt;? PaintSurface;" />
       <MemberSignature Language="ILAsm" Value=".event class System.EventHandler`1&lt;class SkiaSharp.Views.Desktop.SKPaintSurfaceEventArgs&gt; PaintSurface" />
       <MemberSignature Language="DocId" Value="E:SkiaSharp.Views.Gtk.SKDrawingArea.PaintSurface" />
       <MemberType>Event</MemberType>
       <AssemblyInfo>
-        <AssemblyName>SkiaSharp.Views.Gtk3</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <AssemblyInfo>
         <AssemblyName>SkiaSharp.Views.Gtk4</AssemblyName>
-        <AssemblyVersion>4.150.0.0</AssemblyVersion>
+        <AssemblyVersion>4.160.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
           <AttributeName Language="C#">[System.ComponentModel.Category("Appearance")]</AttributeName>
+        </Attribute>
+        <Attribute>
+          <AttributeName Language="C#">[System.Runtime.CompilerServices.Nullable(new System.Byte[] { 2, 1 })]</AttributeName>
         </Attribute>
       </Attributes>
       <ReturnValue>
@@ -209,29 +171,29 @@ protected override void OnPaintSurface (SKPaintSurfaceEventArgs e)
         <summary>Occurs when the canvas needs to be redrawn.</summary>
         <remarks>
           <format type="text/markdown"><![CDATA[
-## Remarks
-
-There are two ways to draw on this surface: by overriding the
-<xref:SkiaSharp.Views.Gtk.SKDrawingArea.OnPaintSurface(SkiaSharp.Views.Desktop.SKPaintSurfaceEventArgs)>
-method, or by attaching a handler to the
-<xref:SkiaSharp.Views.Gtk.SKDrawingArea.PaintSurface>
-event.
-
-## Examples
-
-```csharp
-myView.PaintSurface += (sender, e) => {
-    var surface = e.Surface;
-    var surfaceWidth = e.Info.Width;
-    var surfaceHeight = e.Info.Height;
-
-    var canvas = surface.Canvas;
-
-    // draw on the canvas
-    canvas.Flush ();
-};
-```
-]]></format>
+             ## Remarks
+            
+             There are two ways to draw on this surface: by overriding the
+             <xref:SkiaSharp.Views.Gtk.SKDrawingArea.OnPaintSurface(SkiaSharp.Views.Desktop.SKPaintSurfaceEventArgs)>
+             method, or by attaching a handler to the
+             <xref:SkiaSharp.Views.Gtk.SKDrawingArea.PaintSurface>
+             event.
+            
+             ## Examples
+            
+             ```csharp
+             myView.PaintSurface += (sender, e) => {
+                 var surface = e.Surface;
+                 var surfaceWidth = e.Info.Width;
+                 var surfaceHeight = e.Info.Height;
+            
+                 var canvas = surface.Canvas;
+            
+                 // draw on the canvas
+                 canvas.Flush ();
+             };
+             ```
+             ]]></format>
         </remarks>
       </Docs>
     </Member>
