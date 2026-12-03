@@ -38,7 +38,8 @@ New-Item -ItemType Directory -Force $productRoot, $dependencyRoot, $DependencyCa
 
 # Select the managed SkiaSharp and HarfBuzzSharp packages to document.
 $transportPackages = @(Get-ChildItem -LiteralPath $transportPackageRoot -Filter '*.nupkg' -File)
-$deferredProductPackageIds = @('SkiaSharp.Views.Gtk3', 'SkiaSharp.Views.Uno.WinUI')
+# SkiaSharp.Testing is deferred until its Learn moniker exists: https://github.com/mono/SkiaSharp-API-docs/issues/235
+$deferredProductPackageIds = @('SkiaSharp.Views.Gtk3', 'SkiaSharp.Views.Uno.WinUI', 'SkiaSharp.Testing')
 $productPackages = @($transportPackages | Where-Object {
     $identity = Get-NuGetPackageIdentity $_
     $identity.Id -match '^(SkiaSharp|HarfBuzzSharp)(\.|$)' -and

@@ -146,7 +146,8 @@ $assets = foreach ($assembly in @(Get-ChildItem -LiteralPath $ProductRoot -Filte
         continue
     }
     $packageId = $relativePath.Split([IO.Path]::DirectorySeparatorChar)[0]
-    if ($packageId -eq 'SkiaSharp.Views.Uno.WinUI') {
+    # Also skip testing in workspaces prepared before the temporary exclusion.
+    if ($packageId -in @('SkiaSharp.Views.Uno.WinUI', 'SkiaSharp.Testing')) {
         continue
     }
     $documentation = [IO.Path]::ChangeExtension($assembly.FullName, '.xml')
